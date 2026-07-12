@@ -5,6 +5,7 @@ Saves data to Cloudflare R2 with date partitioning and downloads images
 """
 
 from playwright.sync_api import sync_playwright
+import json
 import re
 import os
 import sys
