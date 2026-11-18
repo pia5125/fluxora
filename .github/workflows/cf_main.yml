@@ -3,7 +3,7 @@ name: CF R2 workflow pipeline
 on:
   schedule:
     # Run every 2 days at 3:00 AM UTC
-    - cron: '0 3 */2 * *'
+    - cron: '4 3 */2 * *'
 
   workflow_dispatch:  # Allow manual trigger with category selection
     inputs:
